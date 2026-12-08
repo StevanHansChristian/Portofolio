@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stevan Hans Christian, S.Ds. — Graphic Designer, Motion Designer &amp; Video Editor</title>
+    
+    <!-- Google Fonts: Inter & Instrument Serif (untuk sentuhan editorial) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Konfigurasi Tailwind untuk warna & font Editorial Light Mode -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Instrument Serif', 'serif'],
+                    },
+                    colors: {
+                        paper: '#FAFAFA',
+                        ink: '#111111',
+                        muted: '#666666',
+                        hairline: '#E5E5E5',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAFAFA;
+            color: #111111;
+            overflow-x: hidden;
+        }
+        
+        .glass-nav {
+            background: rgba(250, 250, 250, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-ink selection:text-white">
+
+    <!-- ==========================================
+         1. MINIMALIST NAVIGATION BAR
+    =========================================== -->
+    <header class="fixed top-0 left-0 right-0 z-40 glass-nav border-b border-hairline">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+            <!-- Brand Name -->
+            <a href="#" class="font-display text-sm sm:text-base font-bold tracking-tight text-ink uppercase">
+                Stevan Hans Christian<span class="font-serif italic font-normal text-xl ml-0.5 text-muted">.</span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-widest font-medium text-muted">
+                <a href="#works" class="hover:text-ink transition-colors">Karya</a>
+                <a href="#about" class="hover:text-ink transition-colors">Tentang</a>
+                <a href="#contact" class="px-4 py-2 rounded-full border border-ink text-ink hover:bg-ink hover:text-white transition-all">Kontak</a>
+            </nav>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 text-ink focus:outline-none">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-paper border-b border-hairline px-5 py-4 space-y-3">
+            <a href="#works" class="block text-xs uppercase tracking-widest font-medium text-muted hover:text-ink py-1">Karya</a>
+            <a href="#about" class="block text-xs uppercase tracking-widest font-medium text-muted hover:text-ink py-1">Tentang</a>
+            <a href="#contact" class="block text-xs uppercase tracking-widest font-medium text-ink py-1">Kontak</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             2. EDITORIAL HERO SECTION
+        =========================================== -->
+        <section class="pt-32 pb-20 sm:pt-44 sm:pb-28 px-5 sm:px-8 max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+                <div class="lg:col-span-8">
+                    <p class="text-xs uppercase tracking-[0.2em] text-muted mb-6 font-medium">
+                        Stevan Hans Christian, S.Ds. &mdash; Portfolio 2023&ndash;2026
+                    </p>
+                    <h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-semibold tracking-tight text-ink leading-[1.08] mb-6">
+                        Graphic Designer, Motion Designer, Video Editor &amp; <span class="font-serif italic font-normal text-5xl sm:text-7xl md:text-8xl">Visual</span> Production.
+                    </h1>
+                </div>
+                <div class="lg:col-span-4 lg:pb-2">
+                    <p class="text-sm text-muted leading-relaxed mb-6">
+                        Graphic Designer at <strong>PT. Alam Sutera Realty</strong> with a Bachelor's degree in Visual Communication Design from Universitas Multimedia Nusantara (2020&ndash;2024). Specializing in Graphic Design, Motion Graphics, Video Editing, Photography, Videography, and Drone operation.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a href="#works" class="px-5 py-2.5 rounded-full bg-ink text-white text-xs uppercase tracking-widest font-medium hover:opacity-80 transition-opacity">
+                            Explore Works &darr;
+                        </a>
+                        <!-- Link langsung ke Folder Utama Google Drive Portofolio -->
+                        <a id="hero-drive-link" href="https://drive.google.com/drive/folders/1ahJvkS3gl6ZAxVUTyOwJgbPPqXO_x-PZ?usp=drive_link" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white border border-hairline text-ink text-xs uppercase tracking-widest font-medium hover:border-ink transition-colors">
+                            Full Google Drive &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3. SELECTED WORKS SECTION (01)
+        =========================================== -->
+        <section id="works" class="py-16 sm:py-24 px-5 sm:px-8 max-w-6xl mx-auto border-t border-hairline">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.2em] text-muted block mb-2">01 / Archive</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink">Selected Works</h2>
+                </div>
+
+                <!-- Minimalist Filter Tabs with Dynamic Counts -->
+                <div class="flex flex-wrap gap-2" id="filter-buttons">
+                    <button data-filter="all" class="filter-btn active px-4 py-1.5 rounded-full text-xs font-medium bg-ink text-white transition-all">
+                        Semua (<span id="count-all">38</span>)
+                    </button>
+                    <button data-filter="alam-sutera" class="filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-transparent text-muted hover:text-ink border border-hairline transition-all">
+                        Alam Sutera (<span id="count-alam-sutera">8</span>)
+                    </button>
+                    <button data-filter="sctv" class="filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-transparent text-muted hover:text-ink border border-hairline transition-all">
+                        Liputan 6 SCTV (<span id="count-sctv">25</span>)
+                    </button>
+                    <button data-filter="lainnya" class="filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-transparent text-muted hover:text-ink border border-hairline transition-all">
+                        Lainnya (<span id="count-lainnya">5</span>)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Direct Parent Google Drive Folder Bar -->
+            <div id="drive-folder-bar" class="mb-8 p-4 rounded-xl bg-white border border-hairline flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-full bg-neutral-100 border border-hairline flex items-center justify-center text-ink shrink-0">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"></path></svg>
+                    </span>
+                    <p id="drive-bar-text" class="text-xs sm:text-sm text-muted">
+                        Akses seluruh arsip resolusi penuh di folder utama Google Drive.
+                    </p>
+                </div>
+                <a id="drive-bar-link" href="https://drive.google.com/drive/folders/1ahJvkS3gl6ZAxVUTyOwJgbPPqXO_x-PZ?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-ink hover:opacity-60 transition-opacity shrink-0">
+                    Buka Folder Drive &rarr;
+                </a>
+            </div>
+
+            <!-- 3-Column Editorial Grid -->
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-12">
+                <!-- Project cards will be injected here by JS -->
+            </div>
+
+            <!-- Show More / Show Less Toggle (khusus tab Semua) -->
+            <div id="show-more-container" class="mt-14 text-center hidden">
+                <button id="show-more-btn" class="px-6 py-3 rounded-full bg-white border border-ink text-ink text-xs uppercase tracking-widest font-medium hover:bg-ink hover:text-white transition-all">
+                    Lihat Semua Karya (38)
+                </button>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. ABOUT & TOOLS SECTION (02)
+        =========================================== -->
+        <section id="about" class="py-16 sm:py-24 px-5 sm:px-8 max-w-6xl mx-auto border-t border-hairline">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Bio -->
+                <div class="lg:col-span-5">
+                    <span class="text-xs uppercase tracking-[0.2em] text-muted block mb-2">02 / Profile</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-semibold text-ink mb-5">About &amp; Experience</h2>
+                    <p class="text-muted text-sm sm:text-base leading-relaxed mb-6">
+                        I'm Stevan Hans Christian, S.Ds., a Graphic Designer at <strong>PT. Alam Sutera Realty</strong> (graduated from Universitas Multimedia Nusantara, 2020&ndash;2024). Proficient in Adobe Creative Suite, Blender, and Unreal Engine 5, as well as operating professional cameras and drones from concept to post-production.
+                    </p>
+                    
+                    <!-- Skills & Expertise -->
+                    <h3 class="text-xs uppercase tracking-widest text-muted font-medium mb-3">Skills &amp; Expertise</h3>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Graphic Design</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Motion Graphics</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Video Editing</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Photography &amp; Videography</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Drone Operation</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Signage &amp; Wayfinding</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Branding &amp; Identity</span>
+                    </div>
+
+                    <!-- Software & Certifications -->
+                    <h3 class="text-xs uppercase tracking-widest text-muted font-medium mb-3">Software &amp; Certifications</h3>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">After Effects</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Illustrator</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Photoshop</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Premiere Pro</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Unreal Engine 5</span>
+                        <span class="px-3 py-1.5 rounded-full bg-white border border-hairline text-xs font-medium text-ink">Blender</span>
+                        <span class="px-3 py-1.5 rounded-full bg-neutral-100 border border-hairline text-xs font-medium text-muted">ACP Visual Design</span>
+                        <span class="px-3 py-1.5 rounded-full bg-neutral-100 border border-hairline text-xs font-medium text-muted">ETS TOEIC</span>
+                        <span class="px-3 py-1.5 rounded-full bg-neutral-100 border border-hairline text-xs font-medium text-muted">AGATE UE5</span>
+                    </div>
+
+                    <a href="https://www.linkedin.com/in/stevan-hans-christian-244017275" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold text-ink hover:opacity-60 transition-opacity">
+                        Connect on LinkedIn &rarr;
+                    </a>
+                </div>
+
+                <!-- Experience & Education List (Editorial Hairline Style) -->
+                <div class="lg:col-span-7 divide-y divide-hairline border-t border-b border-hairline">
+                    <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                            <h3 class="font-display font-medium text-ink">PT. Alam Sutera Realty</h3>
+                            <span class="text-xs text-muted">Graphic Design Specialist</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-muted sm:text-right">Jan 2026 &ndash; Present</p>
+                    </div>
+                    <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                            <h3 class="font-display font-medium text-ink">SCTV (Liputan 6)</h3>
+                            <span class="text-xs text-muted">Motion Graphic Design</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-muted sm:text-right">Oct 2024 &ndash; Jan 2026</p>
+                    </div>
+                    <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                            <h3 class="font-display font-medium text-ink">Cherish &amp; Co. Planner</h3>
+                            <span class="text-xs text-muted">Freelance &bull; Graphic Designer</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-muted sm:text-right">Feb 2024 &ndash; Jun 2024</p>
+                    </div>
+                    <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                            <h3 class="font-display font-medium text-ink">PT. Charoen Pokphand Indonesia, Tbk.</h3>
+                            <span class="text-xs text-muted">Internship &bull; Digital Marketing &amp; Graphic Design</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-muted sm:text-right">Jun 2023 &ndash; Jan 2024</p>
+                    </div>
+                    <div class="py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                        <div>
+                            <h3 class="font-display font-medium text-ink">Universitas Multimedia Nusantara</h3>
+                            <span class="text-xs text-muted">Bachelor of Visual Communication Design (S.Ds.)</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-muted sm:text-right">Aug 2020 &ndash; Aug 2024</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. CONTACT & FOOTER (03)
+        =========================================== -->
+        <footer id="contact" class="py-20 px-5 sm:px-8 max-w-6xl mx-auto border-t border-hairline">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-16 border-b border-hairline">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.2em] text-muted block mb-3">03 / Get in Touch</span>
+                    <h2 class="font-display text-3xl sm:text-5xl font-semibold text-ink tracking-tight">
+                        Let's create something <span class="font-serif italic font-normal">meaningful.</span>
+                    </h2>
+                </div>
+
+                <!-- Contact Links -->
+                <div class="flex flex-wrap gap-3">
+                    <a href="mailto:stevanhanschristian9@gmail.com" class="px-5 py-2.5 rounded-full bg-ink text-white text-xs uppercase tracking-widest font-medium hover:opacity-80 transition-opacity">
+                        Email Me
+                    </a>
+                    <a href="https://wa.me/6282172646464" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white border border-hairline text-ink text-xs uppercase tracking-widest font-medium hover:border-ink transition-colors">
+                        WhatsApp
+                    </a>
+                    <a href="https://instagram.com/stevanhans" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white border border-hairline text-ink text-xs uppercase tracking-widest font-medium hover:border-ink transition-colors">
+                        Instagram
+                    </a>
+                    <a href="https://www.linkedin.com/in/stevan-hans-christian-244017275" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white border border-hairline text-ink text-xs uppercase tracking-widest font-medium hover:border-ink transition-colors">
+                        LinkedIn
+                    </a>
+                    <!-- PANDUAN EDIT LINK GOOGLE DRIVE: Ganti href dengan link Google Drive asli kamu -->
+                    <a id="footer-drive-link" href="https://drive.google.com/drive/folders/1ahJvkS3gl6ZAxVUTyOwJgbPPqXO_x-PZ?usp=drive_link" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-white border border-ink text-ink text-xs uppercase tracking-widest font-medium hover:bg-ink hover:text-white transition-colors">
+                        Full Drive Portfolio
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-muted gap-4">
+                <p>&copy; 2026 Stevan Hans Christian. All rights reserved.</p>
+                <p>Based in Indonesia &mdash; Available for Broadcast, Branding &amp; Motion Projects.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ==========================================
+         PROJECT LIGHTBOX / MODAL (LIGHT EDITORIAL)
+    =========================================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/40 backdrop-blur-sm p-4 sm:p-6">
+        <div class="relative w-full max-w-3xl bg-white border border-hairline rounded-2xl overflow-hidden shadow-2xl max-h-[90vh] flex flex-col">
+            <!-- Close Button -->
+            <button id="close-modal" aria-label="Close modal" class="absolute top-4 right-4 z-10 w-9 h-9 rounded-full bg-white/90 hover:bg-ink hover:text-white text-ink border border-hairline flex items-center justify-center transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+
+            <!-- Modal Image Preview -->
+            <div class="w-full aspect-video bg-neutral-100 overflow-hidden shrink-0 border-b border-hairline relative">
+                <img id="modal-img" src="" alt="Project Preview" class="w-full h-full object-cover">
+                <div id="modal-svg-fallback" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-neutral-100">
+                    <svg class="w-8 h-8 text-muted mb-3 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <span id="modal-fallback-cat" class="text-[10px] uppercase tracking-[0.2em] text-muted mb-1"></span>
+                    <span id="modal-fallback-title" class="font-display text-lg font-semibold text-ink"></span>
+                </div>
+            </div>
+
+            <!-- Modal Content -->
+            <div class="p-6 sm:p-8 overflow-y-auto">
+                <span id="modal-category" class="text-xs uppercase tracking-widest text-muted font-medium block mb-2"></span>
+                <h3 id="modal-title" class="font-display text-xl sm:text-2xl font-semibold text-ink mb-3"></h3>
+                <p id="modal-desc" class="text-sm text-muted leading-relaxed mb-6"></p>
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 border-y border-hairline mb-6 text-xs">
+                    <div>
+                        <span class="block text-muted mb-1">Client</span>
+                        <span id="modal-client" class="font-medium text-ink"></span>
+                    </div>
+                    <div>
+                        <span class="block text-muted mb-1">Role</span>
+                        <span id="modal-role" class="font-medium text-ink"></span>
+                    </div>
+                    <div>
+                        <span class="block text-muted mb-1">Year</span>
+                        <span id="modal-year" class="font-medium text-ink"></span>
+                    </div>
+                    <div>
+                        <span class="block text-muted mb-1">Tools</span>
+                        <span id="modal-tools" class="font-medium text-ink"></span>
+                    </div>
+                </div>
+
+                <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-ink text-white text-xs uppercase tracking-widest font-medium hover:opacity-80 transition-opacity">
+                    Buka Folder Karya di Google Drive
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         JAVASCRIPT: DATA PROYEK, FILTER & MODAL
+    =========================================== -->
+    <script>
+        /* 
+         * LINK UTAMA & KATEGORI GOOGLE DRIVE:
+         */
+        const driveFolderLink = "https://drive.google.com/drive/folders/1ahJvkS3gl6ZAxVUTyOwJgbPPqXO_x-PZ?usp=drive_link";
+        const parentDriveLinks = {
+            "all": {
+                url: driveFolderLink,
+                text: "Akses seluruh arsip resolusi penuh di folder utama Google Drive."
+            },
+            "alam-sutera": {
+                url: "https://drive.google.com/drive/folders/187QigU68S8zynlO2hl19qjl9kPKNFLtB",
+                text: "Folder Google Drive khusus karya PT. Alam Sutera Realty."
+            },
+            "sctv": {
+                url: "https://drive.google.com/drive/folders/1hrH1GxjTBR7Xs0r31xqVq5ag7LuA7eCN",
+                text: "Folder Google Drive khusus karya Liputan 6 SCTV."
+            },
+            "lainnya": {
+                url: driveFolderLink,
+                text: "Arsip proyek komersial, tugas akhir, dan magang di Google Drive."
+            }
+        };
+
+        // Otomatis menyamakan link Drive di bagian Hero dan Footer
+        document.getElementById('hero-drive-link').href = driveFolderLink;
+        document.getElementById('footer-drive-link').href = driveFolderLink;
+
+        /* 
+         * PANDUAN GANTI THUMBNAIL ASLI DI GITHUB PAGES:
+         * 1) Buat folder bernama 'images' sejajar dengan file index.html ini.
+         * 2) Simpan gambar thumbnail kamu dengan nama sesuai slug (misal: 'images/macnifest.jpg').
+         * 3) Jika gambar belum di-upload, sistem otomatis menampilkan placeholder editorial yang rapi.
+         */
+        const projects = [
+            // ==========================================
+            // KATEGORI 1: ALAM SUTERA (8 PROYEK - 2026)
+            // ==========================================
+            {
+                id: 1,
+                company: "alam-sutera",
+                title: "Macnifest (Flavor Bliss 16th Anniversary)",
+                categoryLabel: "Alam Sutera • Event & Video Production",
+                role: "Video Editor, Documentation Coordinator & Visual Designer",
+                year: "2026",
+                client: "PT. Alam Sutera Realty (Flavor Bliss)",
+                tools: "Premiere Pro, After Effects, Drone, Camera",
+                image: "images/macnifest.jpg",
+                description: "Produksi dokumentasi, pengeditan aftermovie resmi festival musik & ulang tahun ke-16 Flavor Bliss (MACNIFEST 2026), serta pembuatan materi grafis pendukung acara.",
+                link: "https://drive.google.com/drive/folders/1UbwklHpt4mhI8FirGpzQeGN4HtK1zkZx"
+            },
+            {
+                id: 2,
+                company: "alam-sutera",
+                title: "B16 Rewards",
+                categoryLabel: "Alam Sutera • Graphic & Installation",
+                role: "Graphic & Installation Designer",
+                year: "2026",
+                client: "PT. Alam Sutera Realty",
+                tools: "Illustrator, Photoshop, 3D Mockup",
+                image: "images/b16-rewards.jpg",
+                description: "Perancangan signage acara, instalasi kubus (cube installation), serta materi visual promosi untuk program loyalitas B16 Rewards di kawasan Alam Sutera.",
+                link: "https://drive.google.com/drive/folders/15MTYrO_60U0A-vZBEbgFVpclIG0Wf5Hc"
+            },
+            {
+                id: 3,
+                company: "alam-sutera",
+                title: "Summer Bliss 2026",
+                categoryLabel: "Alam Sutera • Campaign & Content",
+                role: "Graphic Designer & Content Creator",
+                year: "2026",
+                client: "PT. Alam Sutera Realty (Flavor Bliss)",
+                tools: "Photoshop, Illustrator, Premiere Pro",
+                image: "images/summer-bliss-2026.jpg",
+                description: "Pembuatan key visual, materi promosi digital, dan konten dokumentasi untuk rangkaian acara Summer Bliss 2026 di Flavor Bliss Alam Sutera.",
+                link: "https://drive.google.com/drive/folders/1o4fO02J6pzWUa1qLj3y2ITE9VwEvlAje"
+            },
+            {
+                id: 4,
+                company: "alam-sutera",
+                title: "Konten IG Flavor Bliss",
+                categoryLabel: "Alam Sutera • Social Media & Reels",
+                role: "Graphic Designer & Video Editor",
+                year: "2026",
+                client: "PT. Alam Sutera Realty (Flavor Bliss)",
+                tools: "Photoshop, Illustrator, Premiere Pro, After Effects",
+                image: "images/konten-ig-flavor-bliss.jpg",
+                description: "Pengembangan konten visual harian, desain feed/story, serta video reels promosi tenant dan event untuk akun Instagram resmi Flavor Bliss.",
+                link: "https://drive.google.com/drive/folders/1zhu1jzdE47xS5Ma2gU95T0pVE2k1FX1q"
+            },
+            {
+                id: 5,
+                company: "alam-sutera",
+                title: "Ceria Pasar 8",
+                categoryLabel: "Alam Sutera • Event & Visual Production",
+                role: "Graphic Designer & Visual Production",
+                year: "2026",
+                client: "PT. Alam Sutera Realty (Pasar 8)",
+                tools: "Photoshop, Illustrator, Premiere Pro",
+                image: "images/ceria-pasar-8.jpg",
+                description: "Desain materi promosi, dekorasi grafis acara, dan konten dokumentasi untuk kampanye Ceria Pasar 8 Alam Sutera.",
+                link: "https://drive.google.com/drive/folders/13M2AkG6N8Iy-lVtB1UllKdwJCK95xS0f"
+            },
+            {
+                id: 6,
+                company: "alam-sutera",
+                title: "5K RUN",
+                categoryLabel: "Alam Sutera • Sports Event & Drone",
+                role: "Graphic Designer & Event Documentation",
+                year: "2026",
+                client: "PT. Alam Sutera Realty",
+                tools: "Illustrator, Photoshop, Camera, Drone",
+                image: "images/5k-run.jpg",
+                description: "Perancangan aset visual, signage rute/venue, serta produksi foto dan video dokumentasi untuk event olahraga lari 5K RUN Alam Sutera.",
+                link: "https://drive.google.com/drive/folders/1NVPEf0FtvdPSRV_QOhcKZYIrMbiOOT66"
+            },
+            {
+                id: 7,
+                company: "alam-sutera",
+                title: "Piala Dunia 2026",
+                categoryLabel: "Alam Sutera • Thematic Campaign",
+                role: "Graphic & Event Visual Designer",
+                year: "2026",
+                client: "PT. Alam Sutera Realty",
+                tools: "Photoshop, Illustrator, After Effects",
+                image: "images/piala-dunia-2026.jpg",
+                description: "Desain key visual tematik, materi promosi digital, dan elemen grafis venue untuk program kampanye serta nonton bareng Piala Dunia 2026.",
+                link: "https://drive.google.com/drive/folders/1c3dVRqbvrj0jrKp49tHqhMwR3aqJgHGx"
+            },
+            {
+                id: 8,
+                company: "alam-sutera",
+                title: "Senandung Halaman Temu",
+                categoryLabel: "Alam Sutera • Music Event & Visual",
+                role: "Graphic Designer & Video Editor",
+                year: "2026",
+                client: "PT. Alam Sutera Realty",
+                tools: "Illustrator, Photoshop, Premiere Pro",
+                image: "images/senandung-halaman-temu.jpg",
+                description: "Pengembangan identitas visual, materi promosi acara musik komunitas Senandung Halaman Temu, serta dokumentasi audiovisual.",
+                link: "https://drive.google.com/drive/folders/1Rdg1QbPGe_mcx1WJAsJT_Qg12dz_Pt6o"
+            },
+
+            // ==========================================
+            // KATEGORI 2: LAINNYA (5 PROYEK)
+            // ==========================================
+            {
+                id: 9,
+                company: "lainnya",
+                title: "Korean Cultural Center (Bumper, Endtag, Flash Motion)",
+                categoryLabel: "Commercial • Motion Graphics",
+                role: "Motion Designer",
+                year: "2025",
+                client: "Korean Cultural Center",
+                tools: "After Effects, Illustrator",
+                image: "images/korean-cultural-center-motion.jpg",
+                description: "Pembuatan paket motion graphics meliputi bumper pembuka, endtag, dan flash motion untuk kebutuhan publikasi digital Korean Cultural Center.",
+                link: "https://drive.google.com/drive/folders/1gjLY9rNzqhCD-syw7OmoI8xe7CSJm8eU"
+            },
+            {
+                id: 10,
+                company: "lainnya",
+                title: "PT. Metrindo Maju Persada (Logo & Brand Identity)",
+                categoryLabel: "Commercial • Brand Identity",
+                role: "Graphic & Brand Designer",
+                year: "2025",
+                client: "PT. Metrindo Maju Persada",
+                tools: "Adobe Illustrator, Photoshop",
+                image: "images/pt-mmp-logo.jpg",
+                description: "Perancangan logo korporat dan aset identitas visual resmi untuk PT. Metrindo Maju Persada (PT. MMP).",
+                link: "https://drive.google.com/drive/folders/1ncXqCPbP2krhZXerP2Tx2o5BwEIj4bqo"
+            },
+            {
+                id: 11,
+                company: "lainnya",
+                title: "Toko Bang Bewok (Logo & Brand Identity)",
+                categoryLabel: "Commercial • Brand Identity",
+                role: "Graphic & Brand Designer",
+                year: "2025",
+                client: "Toko Bang Bewok",
+                tools: "Adobe Illustrator",
+                image: "images/toko-bang-bewok-logo.jpg",
+                description: "Pembuatan sistem logo lengkap beserta variasi horizontal, vertikal, dan favicon untuk kebutuhan branding dan platform digital Toko Bang Bewok.",
+                link: "https://drive.google.com/drive/folders/1ED5KYOKZxW5OfIGVUvfB5nGj5bp38RSo"
+            },
+            {
+                id: 12,
+                company: "lainnya",
+                title: "Signage System Pasar MOI (Final Project)",
+                categoryLabel: "Final Project • Signage & Wayfinding",
+                role: "Graphic & Wayfinding Designer",
+                year: "2024",
+                client: "Universitas Multimedia Nusantara",
+                tools: "Illustrator, Photoshop, 3D Mockup",
+                image: "images/signage-pasar-moi.jpg",
+                description: "Tugas Akhir S1 DKV UMN: Perancangan sistem signage & wayfinding (directional, informational, regulatory) dengan material baja galvanis, akrilik, dan LED selaras identitas Mall of Indonesia.",
+                link: driveFolderLink
+            },
+            {
+                id: 13,
+                company: "lainnya",
+                title: "CPI Jabar Social Media & Marketing (Internship)",
+                categoryLabel: "Internship • Digital Marketing & GD",
+                role: "Digital Marketing & Graphic Design Intern",
+                year: "2023–2024",
+                client: "PT. Charoen Pokphand Indonesia, Tbk.",
+                tools: "Photoshop, Illustrator",
+                image: "images/cpi-jabar-internship.jpg",
+                description: "Pembuatan konten harian Instagram (@cpi.jabar), brosur, poster hari besar, materi komunikasi internal, dan retouching foto produk PT. Charoen Pokphand Indonesia.",
+                link: driveFolderLink
+            },
+
+            // ==========================================
+            // KATEGORI 3: LIPUTAN 6 SCTV (25 PROYEK - 2024–2026)
+            // ==========================================
+            {
+                id: 14,
+                company: "sctv",
+                title: "Poster Peringatan Hari Nasional",
+                categoryLabel: "Liputan 6 SCTV • Graphic Design",
+                role: "Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "Photoshop, Illustrator",
+                image: "images/sctv-hari-nasional.jpg",
+                description: "Desain poster ucapan dan peringatan hari besar nasional & keagamaan untuk media sosial Liputan 6 SCTV (Jumat Agung, Paskah, Nyepi, Idul Fitri 1446 H, HUT DKI Jakarta).",
+                link: "https://drive.google.com/drive/folders/1awtDE-pN6kbfXdV6LoB498ZiII_v_5cC"
+            },
+            {
+                id: 15,
+                company: "sctv",
+                title: "Liputan 6 Sport (Thumbnail & Grafis Podcast)",
+                categoryLabel: "Liputan 6 SCTV • Graphic & Motion",
+                role: "Graphic & Motion Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "Photoshop, After Effects",
+                image: "images/sctv-lip6sport.jpg",
+                description: "Pembuatan thumbnail YouTube dan paket grafis statistik/line-up untuk program podcast olahraga Liputan 6 Sport.",
+                link: "https://drive.google.com/drive/folders/1wJaVZXReaobVFFtMXZsLGjqCzguEzHOO"
+            },
+            {
+                id: 16,
+                company: "sctv",
+                title: "Infografis News Daily",
+                categoryLabel: "Liputan 6 SCTV • Motion Infographics",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Illustrator",
+                image: "images/sctv-news-daily.jpg",
+                description: "Desain infografis data berita harian untuk segmen News Daily Liputan 6 (data CPNS, isu sosial, ekonomi, dan grafis peta interaktif).",
+                link: "https://drive.google.com/drive/folders/1V9ta40kVX9__HFOW58haMNI4iSfPiULY"
+            },
+            {
+                id: 17,
+                company: "sctv",
+                title: "Bumper Kaleidoskop",
+                categoryLabel: "Liputan 6 SCTV • Motion Graphics",
+                role: "Motion Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Premiere Pro",
+                image: "images/sctv-kaleidoskop.jpg",
+                description: "Perancangan bumper utama, flash transition, dan character generator (CG) untuk program akhir tahun Kaleidoskop Liputan 6.",
+                link: "https://drive.google.com/drive/folders/1ErWVAx9p0cm4rWm71V47Qbcqcc1hcvbB"
+            },
+            {
+                id: 18,
+                company: "sctv",
+                title: "Pilpres & Pelantikan AS",
+                categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-pilpres-as.jpg",
+                description: "Paket short bumper, thumbnail, dan poster liputan khusus Pilpres serta Pelantikan Presiden AS (Trump-Vance).",
+                link: "https://drive.google.com/drive/folders/1iT_dK_c7rJ0Jrv4bqz1FQOChzLUjVV5X"
+            },
+            {
+                id: 19,
+                company: "sctv",
+                title: "Live 24 Jam Digital",
+                categoryLabel: "Liputan 6 SCTV • Graphic Design",
+                role: "Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "Photoshop, Illustrator",
+                image: "images/sctv-live-24-jam.jpg",
+                description: "Desain banner channel YouTube dan materi key visual untuk siaran Live Streaming 24 Jam Liputan 6 SCTV.",
+                link: "https://drive.google.com/drive/folders/1xoRJFCBc15FLfMDLbK9Hbbmcchm5jaPT"
+            },
+            {
+                id: 20,
+                company: "sctv",
+                title: "Promo & Bumper AI Kemerdekaan RI",
+                categoryLabel: "Liputan 6 SCTV • AI & Motion",
+                role: "AI Visual & Motion Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "Generative AI, After Effects, Premiere Pro",
+                image: "images/sctv-promo-ai-hut-ri.jpg",
+                description: "Produksi video promo dan bumper tematik Kemerdekaan RI berbasis teknologi AI untuk penayangan digital dan siaran SCTV.",
+                link: "https://drive.google.com/drive/folders/1CYjCvDxK9UHSxzraU7At-L5DvyWHw0uo"
+            },
+            {
+                id: 21,
+                company: "sctv",
+                title: "OBB HUT RI ke-80",
+                categoryLabel: "Liputan 6 SCTV • Motion Graphics",
+                role: "Motion Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Illustrator",
+                image: "images/sctv-obb-hut-ri.jpg",
+                description: "Pembuatan Opening Billboard (OBB) dan bumper segmen Detik-Detik Proklamasi serta Penurunan Sang Merah Putih HUT ke-80 RI.",
+                link: "https://drive.google.com/drive/folders/1dCe6Iyys3of6n2MCJv4k_02-fN8JiRtF"
+            },
+            {
+                id: 22,
+                company: "sctv",
+                title: "Perjalanan Jurnalis: Menembus Gaza",
+                categoryLabel: "Liputan 6 SCTV • Motion Graphics",
+                role: "Motion Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-menembus-gaza.jpg",
+                description: "Desain bumper, short bumper, dan title treatment dramatis untuk liputan khusus kemanusiaan tim jurnalis Liputan 6 di Gaza.",
+                link: "https://drive.google.com/drive/folders/1mhXVtjB4TsiHxsWReR_Vwq09Jw41F_2D"
+            },
+            {
+                id: 23,
+                company: "sctv",
+                title: "Kronologi AI (Diogo Jota & Tsunami Jepang)",
+                categoryLabel: "Liputan 6 SCTV • AI & Motion",
+                role: "AI Visual & Motion Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "Generative AI, After Effects, Premiere Pro",
+                image: "images/sctv-kronologi-ai.jpg",
+                description: "Rekonstruksi visual kronologi peristiwa berita menggunakan teknologi AI yang dipadukan dengan motion typography dan call-out grafis.",
+                link: "https://drive.google.com/drive/folders/1LbRHklJoRHr_KmfjA9iiFDwiz6SZxJz1"
+            },
+            {
+                id: 24,
+                company: "sctv",
+                title: "Program Sosok (Bumper & Thumbnail)",
+                categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-sosok.jpg",
+                description: "Pembuatan bumper pembuka dengan efek kolase tipografi serta thumbnail YouTube untuk program inspiratif Sosok Liputan 6.",
+                link: "https://drive.google.com/drive/folders/14_3ZNCPW14YIhPkKl9K82k9wVSY93AZp"
+            },
+            {
+                id: 25,
+                company: "sctv",
+                title: "Liputan 6 Awards",
+                categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop, Illustrator",
+                image: "images/sctv-lip6awards.jpg",
+                description: "Pengembangan aset grafis, bumper, dan materi visual penganugerahan untuk ajang tahunan Liputan 6 Awards.",
+                link: "https://drive.google.com/drive/folders/1VJk_D390hw9QXIlsGgcwy2tr7eXoq08r"
+            },
+            {
+                id: 26,
+                company: "sctv",
+                title: "Wall LED Studio",
+                categoryLabel: "Liputan 6 SCTV • Broadcast 3D & Motion",
+                role: "Motion & Broadcast Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Unreal Engine 5 / Blender",
+                image: "images/sctv-wall-led.jpg",
+                description: "Perancangan latar belakang visual dan motion graphics beresolusi tinggi untuk layar Wall LED di studio siaran Liputan 6 SCTV.",
+                link: "https://drive.google.com/drive/folders/15oJR168MJEZK3L_UyLNb6Yf8u-VIgW74"
+            },
+            {
+                id: 27,
+                company: "sctv",
+                title: "Liputan 6 Talks",
+                categoryLabel: "Liputan 6 SCTV • Graphic & Motion",
+                role: "Graphic & Motion Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "Photoshop, After Effects",
+                image: "images/sctv-talks.jpg",
+                description: "Pembuatan thumbnail berdaya klik tinggi dan aset grafis program diskusi isu politik dan terkini Liputan 6 Talks.",
+                link: "https://drive.google.com/drive/folders/10nUeyJDGCys9SdK3d24gLlVsteZQga6A"
+            },
+            {
+                id: 28,
+                company: "sctv",
+                title: "Cuanomix",
+                categoryLabel: "Liputan 6 SCTV • Graphic & Motion",
+                role: "Graphic & Motion Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "Photoshop, After Effects",
+                image: "images/sctv-cuanomix.jpg",
+                description: "Desain thumbnail, grafis monolog presenter, dan visualisasi data ekonomi untuk program literasi finansial Cuanomix.",
+                link: "https://drive.google.com/drive/folders/1Ju2AQidk-YaShUFxAQ2c04JUBtokOZoa"
+            },
+            {
+                id: 29,
+                company: "sctv",
+                title: "Informan Eksklusif",
+                categoryLabel: "Liputan 6 SCTV • Graphic & AI Visual",
+                role: "Graphic & AI Visual Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "Photoshop, Generative AI",
+                image: "images/sctv-informan.jpg",
+                description: "Produksi thumbnail investigasi dan ilustrasi visual berbasis AI untuk segmen eksklusif Informan Liputan 6.",
+                link: "https://drive.google.com/drive/folders/1gHcivPCDUAPCdIhawt7ndfOLlh1fZJ0s"
+            },
+            {
+                id: 30,
+                company: "sctv",
+                title: "Liputan 6 Haji",
+                categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-haji.jpg",
+                description: "Paket short bumper, thumbnail, dan poster informasi untuk peliputan khusus musim ibadah Haji Liputan 6 SCTV.",
+                link: "https://drive.google.com/drive/folders/1RxU6dGdKV66Zm-srXy6E9nZwP75SpKYp"
+            },
+            {
+                id: 31,
+                company: "sctv",
+                title: "Buser Investigasi",
+                categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-buser-investigasi.jpg",
+                description: "Pembuatan elemen grafis broadcast, bumper, dan thumbnail bergaya investigasi kriminal untuk program Buser Investigasi.",
+                link: "https://drive.google.com/drive/folders/1qTY-58fLbzZSoK7mmbLwv2RE5vosj1Wg"
+            },
+            {
+                id: 32,
+                company: "sctv",
+                title: "Point of View (POV)",
+                categoryLabel: "Liputan 6 SCTV • Graphic & Motion",
+                role: "Graphic & Motion Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-pov.jpg",
+                description: "Aset grafis digital, lower thirds, dan bumper segmen untuk program wawancara mendalam Point of View (POV).",
+                link: "https://drive.google.com/drive/folders/1sx6fBHUqtD1FuQItM-OR1eSj3J46ZCvG"
+            },
+            {
+                id: 33,
+                company: "sctv",
+                title: "Kamu Harus Tau (KHT)",
+                categoryLabel: "Liputan 6 SCTV • Motion Graphics",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Illustrator",
+                image: "images/sctv-kht.jpg",
+                description: "Desain grafis informatif dan motion graphics dinamis untuk segmen edukasi singkat Kamu Harus Tau (KHT).",
+                link: "https://drive.google.com/drive/folders/1yR1KDkSjBjs09H79cbVKZdE8kVOcNSQh"
+            },
+            {
+                id: 34,
+                company: "sctv",
+                title: "Program Spesial",
+                categoryLabel: "Liputan 6 SCTV • Motion Graphics",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-program-spesial.jpg",
+                description: "Pembuatan paket visual grafis dan bumper untuk berbagai tayangan dan liputan program spesial Liputan 6 SCTV.",
+                link: "https://drive.google.com/drive/folders/1QlE2jOLSIsdmiVPrbzJQvF45GPqQfmF4"
+            },
+            {
+                id: 35,
+                company: "sctv",
+                title: "Muslimpedia",
+                categoryLabel: "Liputan 6 SCTV • Motion Graphics",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Illustrator",
+                image: "images/sctv-muslimpedia.jpg",
+                description: "Desain grafis tematik Islami, bumper, dan paket visual untuk program digital religi Muslimpedia.",
+                link: "https://drive.google.com/drive/folders/1wHiCKGG88z96QaVICLaSABMU8xKYb3d-"
+            },
+            {
+                id: 36,
+                company: "sctv",
+                title: "Ustad Menjawab",
+                categoryLabel: "Liputan 6 SCTV • Motion Graphics",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-ustad-menjawab.jpg",
+                description: "Paket grafis, lower thirds, dan bumper pembuka untuk segmen tanya jawab keagamaan Ustad Menjawab.",
+                link: "https://drive.google.com/drive/folders/1g9hnvXRiGdxbASkOKG02pwSSHHuZ8yV1"
+            },
+            {
+                id: 37,
+                company: "sctv",
+                title: "Misa Paskah",
+                categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-misa-paskah.jpg",
+                description: "Perancangan aset grafis siaran, bumper, dan materi publikasi digital untuk liputan khusus Misa Paskah.",
+                link: "https://drive.google.com/drive/folders/1Y1vrf8EX9vgLxXm9xb4QmMap-ei1ixFJ"
+            },
+            {
+                id: 38,
+                company: "sctv",
+                title: "Imlek",
+                categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
+                role: "Motion & Graphic Designer",
+                year: "2024–2026",
+                client: "Liputan 6 SCTV",
+                tools: "After Effects, Photoshop",
+                image: "images/sctv-imlek.jpg",
+                description: "Desain grafis tematik Tahun Baru Imlek, bumper program, dan materi visual siaran khusus Liputan 6.",
+                link: "https://drive.google.com/drive/folders/1Ybvp-LgLWF0UOQNbOkWPOHTK2joq2EDu"
+            }
+        ];
+
+        // DOM Elements
+        const projectsGrid = document.getElementById('projects-grid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const showMoreContainer = document.getElementById('show-more-container');
+        const showMoreBtn = document.getElementById('show-more-btn');
+        const driveBarText = document.getElementById('drive-bar-text');
+        const driveBarLink = document.getElementById('drive-bar-link');
+        const modal = document.getElementById('project-modal');
+        const closeModalBtn = document.getElementById('close-modal');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        let currentFilter = 'all';
+        let showAllInAllTab = false;
+        const INITIAL_LIMIT = 12;
+
+        // Render Projects Function
+        function renderProjects(filter = 'all') {
+            currentFilter = filter;
+            projectsGrid.innerHTML = '';
+
+            // Update Drive Bar
+            const driveInfo = parentDriveLinks[filter] || parentDriveLinks['all'];
+            driveBarText.textContent = driveInfo.text;
+            driveBarLink.href = driveInfo.url;
+
+            const filtered = filter === 'all' 
+                ? projects 
+                : projects.filter(p => p.company === filter);
+
+            // Tentukan apakah perlu membatasi jumlah tampilan awal di tab "Semua"
+            let itemsToRender = filtered;
+            if (filter === 'all' && !showAllInAllTab && filtered.length > INITIAL_LIMIT) {
+                itemsToRender = filtered.slice(0, INITIAL_LIMIT);
+                showMoreContainer.classList.remove('hidden');
+                showMoreBtn.textContent = `Lihat Semua Karya (${filtered.length})`;
+            } else if (filter === 'all' && showAllInAllTab && filtered.length > INITIAL_LIMIT) {
+                showMoreContainer.classList.remove('hidden');
+                showMoreBtn.textContent = 'Tampilkan Lebih Sedikit';
+            } else {
+                showMoreContainer.classList.add('hidden');
+            }
+
+            itemsToRender.forEach(project => {
+                const card = document.createElement('article');
+                card.className = 'group cursor-pointer flex flex-col';
+                card.innerHTML = `
+                    <div class="w-full aspect-[16/10] rounded-xl overflow-hidden bg-neutral-100 border border-hairline mb-4 relative">
+                        <img src="${project.image}" alt="${project.title}" 
+                             onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');" 
+                             class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500 ease-out" loading="lazy">
+                        <div class="hidden absolute inset-0 flex-col items-center justify-center p-5 text-center bg-neutral-100 group-hover:bg-neutral-200/70 transition-colors">
+                            <svg class="w-6 h-6 text-muted mb-2 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            <span class="text-[10px] uppercase tracking-[0.15em] text-muted mb-1">${project.categoryLabel}</span>
+                            <span class="font-display text-xs font-semibold text-ink line-clamp-2">${project.title}</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-300 pointer-events-none"></div>
+                    </div>
+                    <div class="flex items-start justify-between gap-4">
+                        <div>
+                            <h3 class="font-display text-base font-semibold text-ink group-hover:opacity-60 transition-opacity">${project.title}</h3>
+                            <p class="text-xs text-muted mt-1 line-clamp-1">${project.description}</p>
+                        </div>
+                        <span class="text-xs text-muted font-medium shrink-0 mt-0.5">${project.year}</span>
+                    </div>
+                `;
+                card.addEventListener('click', () => openModal(project));
+                projectsGrid.appendChild(card);
+            });
+        }
+
+        // Show More / Less Toggle Event
+        showMoreBtn.addEventListener('click', () => {
+            showAllInAllTab = !showAllInAllTab;
+            renderProjects('all');
+        });
+
+        // Open Modal Function
+        function openModal(project) {
+            const modalImg = document.getElementById('modal-img');
+            const modalFallback = document.getElementById('modal-svg-fallback');
+
+            modalImg.classList.remove('hidden');
+            modalFallback.classList.add('hidden');
+            modalFallback.classList.remove('flex');
+
+            modalImg.src = project.image;
+            modalImg.onerror = function() {
+                this.classList.add('hidden');
+                modalFallback.classList.remove('hidden');
+                modalFallback.classList.add('flex');
+                document.getElementById('modal-fallback-cat').textContent = project.categoryLabel;
+                document.getElementById('modal-fallback-title').textContent = project.title;
+            };
+
+            document.getElementById('modal-category').textContent = project.categoryLabel;
+            document.getElementById('modal-title').textContent = project.title;
+            document.getElementById('modal-desc').textContent = project.description;
+            document.getElementById('modal-client').textContent = project.client;
+            document.getElementById('modal-role').textContent = project.role;
+            document.getElementById('modal-year').textContent = project.year;
+            document.getElementById('modal-tools').textContent = project.tools;
+            document.getElementById('modal-link').href = project.link;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Close Modal Function
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Filter Button Events
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-ink', 'text-white');
+                    b.classList.add('bg-transparent', 'text-muted', 'border', 'border-hairline');
+                });
+                btn.classList.remove('bg-transparent', 'text-muted', 'border', 'border-hairline');
+                btn.classList.add('bg-ink', 'text-white');
+
+                renderProjects(btn.dataset.filter);
+            });
+        });
+
+        // Modal Close Events
+        closeModalBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+        });
+
+        // Mobile Menu Toggle
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Initial Render
+        renderProjects('all');
+    </script>
+</body>
+</html>
