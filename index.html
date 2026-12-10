@@ -127,10 +127,10 @@
                 <!-- Minimalist Filter Tabs with Dynamic Counts -->
                 <div class="flex flex-wrap gap-2" id="filter-buttons">
                     <button data-filter="all" class="filter-btn active px-4 py-1.5 rounded-full text-xs font-medium bg-ink text-white transition-all">
-                        Semua (<span id="count-all">38</span>)
+                        Semua (<span id="count-all">39</span>)
                     </button>
                     <button data-filter="alam-sutera" class="filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-transparent text-muted hover:text-ink border border-hairline transition-all">
-                        Alam Sutera (<span id="count-alam-sutera">8</span>)
+                        Alam Sutera (<span id="count-alam-sutera">9</span>)
                     </button>
                     <button data-filter="sctv" class="filter-btn px-4 py-1.5 rounded-full text-xs font-medium bg-transparent text-muted hover:text-ink border border-hairline transition-all">
                         Liputan 6 SCTV (<span id="count-sctv">25</span>)
@@ -164,7 +164,7 @@
             <!-- Show More / Show Less Toggle (khusus tab Semua) -->
             <div id="show-more-container" class="mt-14 text-center hidden">
                 <button id="show-more-btn" class="px-6 py-3 rounded-full bg-white border border-ink text-ink text-xs uppercase tracking-widest font-medium hover:bg-ink hover:text-white transition-all">
-                    Lihat Semua Karya (38)
+                    Lihat Semua Karya (39)
                 </button>
             </div>
         </section>
@@ -386,10 +386,23 @@
          */
         const projects = [
             // ==========================================
-            // KATEGORI 1: ALAM SUTERA (8 PROYEK - 2026)
+            // KATEGORI 1: ALAM SUTERA (9 PROYEK - 2026)
             // ==========================================
             {
                 id: 1,
+                company: "alam-sutera",
+                title: "Jingle Bell Christmas 2026 (Broadway & The Flavor Bliss)",
+                categoryLabel: "Alam Sutera • Seasonal Campaign & Motion",
+                role: "Graphic Designer & Motion Designer",
+                year: "2026",
+                client: "PT. Alam Sutera Realty (Flavor Bliss)",
+                tools: "Photoshop, Illustrator, After Effects",
+                image: "images/christmas-2026.jpg",
+                description: "Perancangan aset visual media sosial (feeds & carousel mekanisme), poster acara, serta video motion promosi untuk kampanye Jingle Bell Christmas 2026 (Christmas Photo Competition, Santa's Mail, Meet & Greet Santa Claus, dan Santa Jingle Parade).",
+                link: "https://drive.google.com/drive/folders/1TLFOnILlXvv9bRZNUGdbhS-PUmEgt_9T"
+            },
+            {
+                id: 2,
                 company: "alam-sutera",
                 title: "Macnifest (Flavor Bliss 16th Anniversary)",
                 categoryLabel: "Alam Sutera • Event & Video Production",
@@ -402,7 +415,7 @@
                 link: "https://drive.google.com/drive/folders/1UbwklHpt4mhI8FirGpzQeGN4HtK1zkZx"
             },
             {
-                id: 2,
+                id: 3,
                 company: "alam-sutera",
                 title: "B16 Rewards",
                 categoryLabel: "Alam Sutera • Graphic & Installation",
@@ -415,7 +428,7 @@
                 link: "https://drive.google.com/drive/folders/15MTYrO_60U0A-vZBEbgFVpclIG0Wf5Hc"
             },
             {
-                id: 3,
+                id: 4,
                 company: "alam-sutera",
                 title: "Summer Bliss 2026",
                 categoryLabel: "Alam Sutera • Campaign & Content",
@@ -428,7 +441,7 @@
                 link: "https://drive.google.com/drive/folders/1o4fO02J6pzWUa1qLj3y2ITE9VwEvlAje"
             },
             {
-                id: 4,
+                id: 5,
                 company: "alam-sutera",
                 title: "Konten IG Flavor Bliss",
                 categoryLabel: "Alam Sutera • Social Media & Reels",
@@ -441,7 +454,7 @@
                 link: "https://drive.google.com/drive/folders/1zhu1jzdE47xS5Ma2gU95T0pVE2k1FX1q"
             },
             {
-                id: 5,
+                id: 6,
                 company: "alam-sutera",
                 title: "Ceria Pasar 8",
                 categoryLabel: "Alam Sutera • Event & Visual Production",
@@ -454,7 +467,7 @@
                 link: "https://drive.google.com/drive/folders/13M2AkG6N8Iy-lVtB1UllKdwJCK95xS0f"
             },
             {
-                id: 6,
+                id: 7,
                 company: "alam-sutera",
                 title: "5K RUN",
                 categoryLabel: "Alam Sutera • Sports Event & Drone",
@@ -467,7 +480,7 @@
                 link: "https://drive.google.com/drive/folders/1NVPEf0FtvdPSRV_QOhcKZYIrMbiOOT66"
             },
             {
-                id: 7,
+                id: 8,
                 company: "alam-sutera",
                 title: "Piala Dunia 2026",
                 categoryLabel: "Alam Sutera • Thematic Campaign",
@@ -480,7 +493,7 @@
                 link: "https://drive.google.com/drive/folders/1c3dVRqbvrj0jrKp49tHqhMwR3aqJgHGx"
             },
             {
-                id: 8,
+                id: 9,
                 company: "alam-sutera",
                 title: "Senandung Halaman Temu",
                 categoryLabel: "Alam Sutera • Music Event & Visual",
@@ -497,7 +510,7 @@
             // KATEGORI 2: LAINNYA (5 PROYEK)
             // ==========================================
             {
-                id: 9,
+                id: 10,
                 company: "lainnya",
                 title: "Korean Cultural Center (Bumper, Endtag, Flash Motion)",
                 categoryLabel: "Commercial • Motion Graphics",
@@ -510,7 +523,7 @@
                 link: "https://drive.google.com/drive/folders/1gjLY9rNzqhCD-syw7OmoI8xe7CSJm8eU"
             },
             {
-                id: 10,
+                id: 11,
                 company: "lainnya",
                 title: "PT. Metrindo Maju Persada (Logo & Brand Identity)",
                 categoryLabel: "Commercial • Brand Identity",
@@ -523,7 +536,7 @@
                 link: "https://drive.google.com/drive/folders/1ncXqCPbP2krhZXerP2Tx2o5BwEIj4bqo"
             },
             {
-                id: 11,
+                id: 12,
                 company: "lainnya",
                 title: "Toko Bang Bewok (Logo & Brand Identity)",
                 categoryLabel: "Commercial • Brand Identity",
@@ -536,7 +549,7 @@
                 link: "https://drive.google.com/drive/folders/1ED5KYOKZxW5OfIGVUvfB5nGj5bp38RSo"
             },
             {
-                id: 12,
+                id: 13,
                 company: "lainnya",
                 title: "Signage System Pasar MOI (Final Project)",
                 categoryLabel: "Final Project • Signage & Wayfinding",
@@ -549,7 +562,7 @@
                 link: driveFolderLink
             },
             {
-                id: 13,
+                id: 14,
                 company: "lainnya",
                 title: "CPI Jabar Social Media & Marketing (Internship)",
                 categoryLabel: "Internship • Digital Marketing & GD",
@@ -566,7 +579,7 @@
             // KATEGORI 3: LIPUTAN 6 SCTV (25 PROYEK - 2024–2026)
             // ==========================================
             {
-                id: 14,
+                id: 15,
                 company: "sctv",
                 title: "Poster Peringatan Hari Nasional",
                 categoryLabel: "Liputan 6 SCTV • Graphic Design",
@@ -579,7 +592,7 @@
                 link: "https://drive.google.com/drive/folders/1awtDE-pN6kbfXdV6LoB498ZiII_v_5cC"
             },
             {
-                id: 15,
+                id: 16,
                 company: "sctv",
                 title: "Liputan 6 Sport (Thumbnail & Grafis Podcast)",
                 categoryLabel: "Liputan 6 SCTV • Graphic & Motion",
@@ -592,7 +605,7 @@
                 link: "https://drive.google.com/drive/folders/1wJaVZXReaobVFFtMXZsLGjqCzguEzHOO"
             },
             {
-                id: 16,
+                id: 17,
                 company: "sctv",
                 title: "Infografis News Daily",
                 categoryLabel: "Liputan 6 SCTV • Motion Infographics",
@@ -605,7 +618,7 @@
                 link: "https://drive.google.com/drive/folders/1V9ta40kVX9__HFOW58haMNI4iSfPiULY"
             },
             {
-                id: 17,
+                id: 18,
                 company: "sctv",
                 title: "Bumper Kaleidoskop",
                 categoryLabel: "Liputan 6 SCTV • Motion Graphics",
@@ -618,7 +631,7 @@
                 link: "https://drive.google.com/drive/folders/1ErWVAx9p0cm4rWm71V47Qbcqcc1hcvbB"
             },
             {
-                id: 18,
+                id: 19,
                 company: "sctv",
                 title: "Pilpres & Pelantikan AS",
                 categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
@@ -631,7 +644,7 @@
                 link: "https://drive.google.com/drive/folders/1iT_dK_c7rJ0Jrv4bqz1FQOChzLUjVV5X"
             },
             {
-                id: 19,
+                id: 20,
                 company: "sctv",
                 title: "Live 24 Jam Digital",
                 categoryLabel: "Liputan 6 SCTV • Graphic Design",
@@ -644,7 +657,7 @@
                 link: "https://drive.google.com/drive/folders/1xoRJFCBc15FLfMDLbK9Hbbmcchm5jaPT"
             },
             {
-                id: 20,
+                id: 21,
                 company: "sctv",
                 title: "Promo & Bumper AI Kemerdekaan RI",
                 categoryLabel: "Liputan 6 SCTV • AI & Motion",
@@ -657,7 +670,7 @@
                 link: "https://drive.google.com/drive/folders/1CYjCvDxK9UHSxzraU7At-L5DvyWHw0uo"
             },
             {
-                id: 21,
+                id: 22,
                 company: "sctv",
                 title: "OBB HUT RI ke-80",
                 categoryLabel: "Liputan 6 SCTV • Motion Graphics",
@@ -670,7 +683,7 @@
                 link: "https://drive.google.com/drive/folders/1dCe6Iyys3of6n2MCJv4k_02-fN8JiRtF"
             },
             {
-                id: 22,
+                id: 23,
                 company: "sctv",
                 title: "Perjalanan Jurnalis: Menembus Gaza",
                 categoryLabel: "Liputan 6 SCTV • Motion Graphics",
@@ -683,7 +696,7 @@
                 link: "https://drive.google.com/drive/folders/1mhXVtjB4TsiHxsWReR_Vwq09Jw41F_2D"
             },
             {
-                id: 23,
+                id: 24,
                 company: "sctv",
                 title: "Kronologi AI (Diogo Jota & Tsunami Jepang)",
                 categoryLabel: "Liputan 6 SCTV • AI & Motion",
@@ -696,7 +709,7 @@
                 link: "https://drive.google.com/drive/folders/1LbRHklJoRHr_KmfjA9iiFDwiz6SZxJz1"
             },
             {
-                id: 24,
+                id: 25,
                 company: "sctv",
                 title: "Program Sosok (Bumper & Thumbnail)",
                 categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
@@ -709,7 +722,7 @@
                 link: "https://drive.google.com/drive/folders/14_3ZNCPW14YIhPkKl9K82k9wVSY93AZp"
             },
             {
-                id: 25,
+                id: 26,
                 company: "sctv",
                 title: "Liputan 6 Awards",
                 categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
@@ -722,7 +735,7 @@
                 link: "https://drive.google.com/drive/folders/1VJk_D390hw9QXIlsGgcwy2tr7eXoq08r"
             },
             {
-                id: 26,
+                id: 27,
                 company: "sctv",
                 title: "Wall LED Studio",
                 categoryLabel: "Liputan 6 SCTV • Broadcast 3D & Motion",
@@ -735,7 +748,7 @@
                 link: "https://drive.google.com/drive/folders/15oJR168MJEZK3L_UyLNb6Yf8u-VIgW74"
             },
             {
-                id: 27,
+                id: 28,
                 company: "sctv",
                 title: "Liputan 6 Talks",
                 categoryLabel: "Liputan 6 SCTV • Graphic & Motion",
@@ -748,7 +761,7 @@
                 link: "https://drive.google.com/drive/folders/10nUeyJDGCys9SdK3d24gLlVsteZQga6A"
             },
             {
-                id: 28,
+                id: 29,
                 company: "sctv",
                 title: "Cuanomix",
                 categoryLabel: "Liputan 6 SCTV • Graphic & Motion",
@@ -761,7 +774,7 @@
                 link: "https://drive.google.com/drive/folders/1Ju2AQidk-YaShUFxAQ2c04JUBtokOZoa"
             },
             {
-                id: 29,
+                id: 30,
                 company: "sctv",
                 title: "Informan Eksklusif",
                 categoryLabel: "Liputan 6 SCTV • Graphic & AI Visual",
@@ -774,7 +787,7 @@
                 link: "https://drive.google.com/drive/folders/1gHcivPCDUAPCdIhawt7ndfOLlh1fZJ0s"
             },
             {
-                id: 30,
+                id: 31,
                 company: "sctv",
                 title: "Liputan 6 Haji",
                 categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
@@ -787,7 +800,7 @@
                 link: "https://drive.google.com/drive/folders/1RxU6dGdKV66Zm-srXy6E9nZwP75SpKYp"
             },
             {
-                id: 31,
+                id: 32,
                 company: "sctv",
                 title: "Buser Investigasi",
                 categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
@@ -800,7 +813,7 @@
                 link: "https://drive.google.com/drive/folders/1qTY-58fLbzZSoK7mmbLwv2RE5vosj1Wg"
             },
             {
-                id: 32,
+                id: 33,
                 company: "sctv",
                 title: "Point of View (POV)",
                 categoryLabel: "Liputan 6 SCTV • Graphic & Motion",
@@ -813,7 +826,7 @@
                 link: "https://drive.google.com/drive/folders/1sx6fBHUqtD1FuQItM-OR1eSj3J46ZCvG"
             },
             {
-                id: 33,
+                id: 34,
                 company: "sctv",
                 title: "Kamu Harus Tau (KHT)",
                 categoryLabel: "Liputan 6 SCTV • Motion Graphics",
@@ -826,7 +839,7 @@
                 link: "https://drive.google.com/drive/folders/1yR1KDkSjBjs09H79cbVKZdE8kVOcNSQh"
             },
             {
-                id: 34,
+                id: 35,
                 company: "sctv",
                 title: "Program Spesial",
                 categoryLabel: "Liputan 6 SCTV • Motion Graphics",
@@ -839,7 +852,7 @@
                 link: "https://drive.google.com/drive/folders/1QlE2jOLSIsdmiVPrbzJQvF45GPqQfmF4"
             },
             {
-                id: 35,
+                id: 36,
                 company: "sctv",
                 title: "Muslimpedia",
                 categoryLabel: "Liputan 6 SCTV • Motion Graphics",
@@ -852,7 +865,7 @@
                 link: "https://drive.google.com/drive/folders/1wHiCKGG88z96QaVICLaSABMU8xKYb3d-"
             },
             {
-                id: 36,
+                id: 37,
                 company: "sctv",
                 title: "Ustad Menjawab",
                 categoryLabel: "Liputan 6 SCTV • Motion Graphics",
@@ -865,7 +878,7 @@
                 link: "https://drive.google.com/drive/folders/1g9hnvXRiGdxbASkOKG02pwSSHHuZ8yV1"
             },
             {
-                id: 37,
+                id: 38,
                 company: "sctv",
                 title: "Misa Paskah",
                 categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
@@ -878,7 +891,7 @@
                 link: "https://drive.google.com/drive/folders/1Y1vrf8EX9vgLxXm9xb4QmMap-ei1ixFJ"
             },
             {
-                id: 38,
+                id: 39,
                 company: "sctv",
                 title: "Imlek",
                 categoryLabel: "Liputan 6 SCTV • Motion & Graphic",
